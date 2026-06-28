@@ -9,6 +9,7 @@
   --accent: #4fffb0;
   --accent2: #4fc3ff;
   --accent3: #ff7eb6;
+  --accent4: #ffb86c;
 }
 
 * {
@@ -291,15 +292,21 @@ header {
 }
 
 .chip-mobile {
-  color: #4fc3ff;
+  color: var(--accent2);
   border-color: rgba(79, 195, 255, 0.3);
   background: rgba(79, 195, 255, 0.07);
 }
 
 .chip-backend {
-  color: #ff7eb6;
+  color: var(--accent3);
   border-color: rgba(255, 126, 182, 0.3);
   background: rgba(255, 126, 182, 0.07);
+}
+
+.chip-data {
+  color: var(--accent);
+  border-color: rgba(79, 255, 176, 0.2);
+  background: rgba(79, 255, 176, 0.1);
 }
 
 .chip-year {
