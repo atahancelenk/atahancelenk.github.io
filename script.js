@@ -11,4 +11,8 @@ function toggleLanguage() {
     document.querySelectorAll("[data-en]").forEach(function (el) {
         el.innerHTML = isTR ? el.dataset.tr : el.dataset.en;
     });
+
+    document.querySelectorAll("[data-href-en]").forEach(function (el) {
+        el.href = isTR ? el.dataset.hrefTr : el.dataset.hrefEn;
+    });
 }
